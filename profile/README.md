@@ -1,11 +1,10 @@
 <div align="center">
-<h1>LessLive</h1>
+<h1>我的 AI 生活圈</h1>
 
 <img src="https://img.shields.io/badge/Community-Open-brightgreen.svg" alt="Community">
 <img src="https://img.shields.io/badge/Researchers-Welcome-ff69b4.svg" alt="Researchers">
 <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue.svg" alt="License">
-<h3>普通人在 AI 时代的生存与生活</h3>
-<p><strong>把个人经验产品化</strong></p>
+<h4>和一群人的烟火气与人情味</h4>
 </div>
 
 ---
@@ -13,7 +12,6 @@
 
 LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开放组织。
 
-与 AI 协作，从自己的热爱出发，把经验转化为可交付的产品与故事，收获同频的人，构建属于自己的生活圈，以应对这个复杂的世界。
 ## 🔬 社会实验
 欢迎参与我们正在开展的一系列社会实验：
 
@@ -29,7 +27,7 @@ LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开�
 
     上大学，除了学习知识，还可以利用课余时间，让家乡的特产走出大山，让自己先人一步踏入社会，毕业时，除了一张学历证书，看看能否还获得一份事业，打破毕业即失业的传说。
 
-## 🤝 做我们的邻居
+## 🤝 把朋友圈变成生活圈
 把装着你故事的仓库同步到 LessLive 组织空间：免费备份数据，保护你的故事安全（参见[隐私政策](https://github.com/orgs/lesslive/discussions/2)），让所有 GitHub 用户都看到我们正在做的事。
 
 - [去串门](https://github.com/orgs/lesslive/repositories)：让你的 AI 助手访问大家的仓库，把他们的经验、方法和故事带回来讲给你听
@@ -38,8 +36,7 @@ LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开�
 
 ---
 <div align="center">
-
-<p>Maximize the world, yet minimize living</p>
+<p>Maximal world, yet minimal living.</p>
 
 <p>世界最大化，但生活最小化</p>
 
