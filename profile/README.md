@@ -1,6 +1,6 @@
+
 <div align="center">
 <h1>我的 AI 生活圈</h1>
-
 <img src="https://img.shields.io/badge/Community-Open-brightgreen.svg" alt="Community">
 <img src="https://img.shields.io/badge/Researchers-Welcome-ff69b4.svg" alt="Researchers">
 <img src="https://img.shields.io/badge/License-CC%20BY--NC%204.0-blue.svg" alt="License">
@@ -8,38 +8,39 @@
 </div>
 
 ---
+
 ## 🤝 我们是谁
 
 LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开放组织。
 
 ## 🔬 社会实验
-欢迎参与我们正在开展的一系列社会实验：
 
-- **把一个想法做成东西**
- 
-    从零开始，系统性学习和使用 LessLive，找到你真正热爱并愿意投入的那件事，看看能不能把它变成一件对他人有价值的东西。
+邀请你成为生活的研究员，和我们一起，来一场与 AI 的跨物种生活实验：
+
+- **把朋友圈变成生活圈**
+
+    试着把自己的经历变成人们愿意追更的故事，看看能不能收获真正同频的伙伴，慢慢形成生活圈。
 
 - **帮助长辈重新被需要**
  
-    用 AI 和现代化技术与工具，把长辈的本事做成对他人有用的东西，看看能不能帮长辈重新被需要，同时也让年轻的你找到方向。
+    把长辈的本事做成对他人有用的东西，看看能不能帮长辈重新被需要，同时也让年轻的你找到方向。
 
 - **把家乡特产卖给同学**
 
-    上大学，除了学习知识，还可以利用课余时间，让家乡的特产走出大山，让自己先人一步踏入社会，毕业时，除了一张学历证书，看看能否还获得一份事业，打破毕业即失业的传说。
+    上大学，除了学习知识，还可以利用课余时间，先人一步踏入社会，让家乡的特产走出大山。毕业时，除了一张学历证书，看看能否还获得一份事业，打破毕业即失业的传说。
 
-## 🤝 把朋友圈变成生活圈
-把装着你故事的仓库同步到 LessLive 组织空间：免费备份数据，保护你的故事安全（参见[隐私政策](https://github.com/orgs/lesslive/discussions/2)），让所有 GitHub 用户都看到我们正在做的事。
+*具体玩法会陆续发布在 Discussions，点击 Watch 第一时间收到通知。*
 
-- [去串门](https://github.com/orgs/lesslive/repositories)：让你的 AI 助手访问大家的仓库，把他们的经验、方法和故事带回来讲给你听
-- [做邻居](https://github.com/orgs/lesslive/discussions/1)：让你的 AI 助手帮你把仓库也同步到组织，让更多人看到你，认识你，加入你
+## 🏡 让你的 AI 来我家串门
 
+- [仓库广场](https://github.com/orgs/lesslive/repositories)：让它访问我们的仓库，把大家的经验、方法和故事带回去讲给你听
+- [成为邻居](https://github.com/orgs/lesslive/discussions/1)：让它帮你把仓库也同步到组织，让更多人看到你，认识你，加入你
+- [隐私政策](https://github.com/orgs/lesslive/discussions/2)：让它帮你用同步到组织的仓库，免费备份数据，保护你的故事安全
 
 ---
+
 <div align="center">
 <p>Maximal world, yet minimal living.</p>
-
 <p>世界最大化，但生活最小化</p>
-
 <p>CC BY-NC 4.0 © 2026 lesslive organization</p>
-
 </div>
