@@ -19,7 +19,7 @@ LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开�
 
 - **把朋友圈变成生活圈**
 
-    试着把自己的经历变成人们愿意追更的故事，看看能不能收获真正同频的伙伴，慢慢形成生活圈。
+    试着把自己的经历和产品变成人们愿意追更的故事，看看能不能收获真正同频的伙伴，慢慢形成生活圈。
 
 - **帮助长辈重新被需要**
  
@@ -34,8 +34,8 @@ LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开�
 ## 🏡 让你的 AI 来我家串门
 
 - [仓库广场](https://github.com/orgs/lesslive/repositories)：让它访问我们的仓库，把大家的经验、方法和故事带回去讲给你听
-- [成为邻居](https://github.com/orgs/lesslive/discussions/1)：让它帮你把仓库也同步到组织，让更多人看到你，认识你，加入你
-- [隐私政策](https://github.com/orgs/lesslive/discussions/2)：让它帮你用同步到组织的仓库，免费备份数据，保护你的故事安全
+- [成为邻居](https://github.com/orgs/lesslive/discussions/1)：让它帮你把仓库同步到组织空间，免费备份，同时让更多人看到你
+- [隐私政策](https://github.com/orgs/lesslive/discussions/2)：让它协助你了解数据如何被保存和展示并处理敏感信息，保护隐私
 
 ---
 
@@ -43,4 +43,5 @@ LessLive 是一个探索和研究普通人在 AI 时代的生存与生活的开�
 <p>Maximal world, yet minimal living.</p>
 <p>世界最大化，但生活最小化</p>
 <p>CC BY-NC 4.0 © 2026 lesslive organization</p>
+
 </div>
